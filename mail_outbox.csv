@@ -1,0 +1,506 @@
+id,to_email,subject,body,status,created_at
+1,chair.bsit@sis.demo,Registration to approve: Maria Santos,"Hi Dr. Villanueva,
+
+Maria Santos (2026-00003) submitted their classes for 1st Semester 2026-2027. Review them in Student Information System under Registrations.
+
+College of Computer Studies",logged,2026-11-28 17:35:22
+6,hackerim871@gmail.com,Verify your Student Information System email,"Hi Jake Hanma,
+
+Enter this 6-digit code to finish creating your student account:
+
+392869
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00023.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 11:09:08
+10,maria.santos@student.demo,Your Student Information System login code,"Hi Maria Santos,
+
+Enter this 6-digit code to finish logging in:
+
+779753
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 11:10:52
+11,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+702296
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 11:11:42
+14,maria.santos@student.demo,Your Student Information System login code,"Hi Maria Santos,
+
+Enter this 6-digit code to finish logging in:
+
+144028
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 11:18:16
+19,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+189868
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 11:23:48
+23,kurtbusbus1+sis@gmail.com,Verify your Student Information System email,"Hi Test Mailer,
+
+Enter this 6-digit code to finish creating your student account:
+
+315540
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00024.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 11:51:59
+24,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+733961
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 11:53:19
+27,kurtbusbus1+pub@gmail.com,Verify your Student Information System email,"Hi Public Test,
+
+Enter this 6-digit code to finish creating your student account:
+
+038680
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00025.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 12:09:01
+28,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+317650
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 12:46:38
+29,sercosoivanrey@gmail.com,Verify your Student Information System email,"Hi Ivan Rey Sercoso,
+
+Enter this 6-digit code to finish creating your student account:
+
+717122
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00026.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 13:35:27
+30,maria.santos@student.demo,Your Student Information System login code,"Hi Maria Santos,
+
+Enter this 6-digit code to finish logging in:
+
+824851
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 13:47:43
+31,sercosoivanrey@gmail.com,Please upload your 2x2 ID photo again,"Hi Ivan Rey,
+
+The registrar could not accept the file you uploaded: hindi ikaw yan
+Upload a new one under My documents.
+
+College of Computer Studies · Student Information System",sent,2026-11-29 13:55:37
+32,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi Ivan Rey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+956271
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 13:57:08
+33,imyeowoim@gmail.com,Verify your Student Information System email,"Hi Ivan2 Sercoso2,
+
+Enter this 6-digit code to finish creating your student account:
+
+136001
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00027.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 14:01:59
+34,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+439563
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 14:03:55
+35,sercosoivanrey@gmail.com,Please upload your PSA birth certificate again,"Hi Ivan Rey,
+
+The registrar could not accept the file you uploaded: wrong psa
+Upload a new one under My documents.
+
+College of Computer Studies · Student Information System",sent,2026-11-29 14:06:26
+36,sercosoivanrey@gmail.com,Please upload your Form 138 (high school report card) again,"Hi Ivan Rey,
+
+The registrar could not accept the file you uploaded: wrong form
+Upload a new one under My documents.
+
+College of Computer Studies · Student Information System",sent,2026-11-29 14:06:59
+37,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi Ivan Rey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+899283
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 14:07:27
+38,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi Ivan Rey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+236345
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 14:10:34
+42,sercosoivanrey@gmail.com,You are officially enrolled,"Hi Ivan Rey,
+
+You are officially enrolled for 1st Semester 2026-2027. Your Certificate of Registration number is COR-20261-000002. Print it from the portal under Registration and fees.
+
+College of Computer Studies · Student Information System",sent,2026-11-29 14:22:53
+44,maria.santos@student.demo,You are officially enrolled,"Hi Maria,
+
+You are officially enrolled for 1st Semester 2026-2027. Your Certificate of Registration number is COR-20261-000001. Print it from the portal under Registration and fees.
+
+College of Computer Studies · Student Information System",logged,2026-11-29 14:23:38
+45,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi Ivan Rey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+477426
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 14:24:30
+46,sercosoivanrey@gmail.com,Your correction request was approved,"Hi IvanRey,
+
+First name: now ""IvanRey"".
+
+College of Computer Studies · Student Information System",sent,2026-11-29 14:27:18
+49,sofia.aquino@student.demo,A hold was placed on your account (Guidance),"Hi Sofia,
+
+The Guidance office placed a hold on your account:
+
+Unreturned library books
+Amount: ₱50.00
+
+You can't enroll until it is cleared. Visit the Guidance office.
+
+College of Computer Studies · Student Information System",logged,2026-11-29 14:36:41
+50,maria.santos@student.demo,Your Student Information System login code,"Hi Maria Santos,
+
+Enter this 6-digit code to finish logging in:
+
+502962
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 14:57:49
+51,maria.santos@student.demo,Your Student Information System login code,"Hi Maria Santos,
+
+Enter this 6-digit code to finish logging in:
+
+284530
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",logged,2026-11-29 14:59:01
+52,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi IvanRey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+779754
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:11:56
+53,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi IvanRey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+760038
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:12:14
+54,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi IvanRey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+109068
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:12:32
+55,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+773744
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:14:16
+56,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+980988
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:15:24
+57,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi IvanRey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+683350
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:15:27
+58,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+929199
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:15:29
+59,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi IvanRey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+715234
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:16:06
+60,sercosoivanrey@gmail.com,Your Student Information System login code,"Hi IvanRey Sercoso,
+
+Enter this 6-digit code to finish logging in:
+
+619036
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:16:40
+61,beatriztristan91@gmail.com,Verify your Student Information System email,"Hi Tristan Beatriz,
+
+Enter this 6-digit code to finish creating your student account:
+
+679861
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00028.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:17:41
+62,haniaalonto01@gmail.com,Verify your Student Information System email,"Hi Hania Alonto,
+
+Enter this 6-digit code to finish creating your student account:
+
+568789
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00029.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:18:15
+63,haniaalonto01@gmail.com,Verify your Student Information System email,"Hi Hania Alonto,
+
+Enter this 6-digit code to finish creating your student account:
+
+300940
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:22:55
+64,haniaalonto23@gmail.com,Verify your Student Information System email,"Hi Ciel Phantomhive,
+
+Enter this 6-digit code to finish creating your student account:
+
+884662
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00030.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 15:28:27
+67,kurtbusbus@gmail.com,Your Student Information System login code,"Hi kurt busbus,
+
+Enter this 6-digit code to finish logging in:
+
+639687
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-11-29 16:01:43
+82,miguel.ramos@student.demo,Final grade posted: CS101,"Hi Miguel,
+
+Your final grade in CS101 Discrete Structures is posted. See My grades in the portal.
+
+View your grades here:
+https://disabilities-kelkoo-metal-gains.trycloudflare.com/3-courses-grades/records.php
+
+College of Computer Studies · Student Information System",logged,2026-12-01 10:20:00
+83,nicole.ramirez@student.demo,Final grade posted: CS101,"Hi Nicole,
+
+Your final grade in CS101 Discrete Structures is posted. See My grades in the portal.
+
+View your grades here:
+https://disabilities-kelkoo-metal-gains.trycloudflare.com/3-courses-grades/records.php
+
+College of Computer Studies · Student Information System",logged,2026-12-01 10:20:00
+84,kurtbusbus@gmail.com,Reset your Student Information System password,"Hi kurt busbus,
+
+Someone asked to reset the password for this account. To choose a new password, open this link within one hour:
+
+https://disabilities-kelkoo-metal-gains.trycloudflare.com/1-accounts/reset.php?token=ec19b40b936a60913461408bd43c2d08aeb01a4b0b2412d292ca36e24f0a27df
+
+If you didn't ask for this, ignore this email. Your password stays the same.
+
+College of Computer Studies",sent,2026-12-01 10:34:21
+85,haniaalonto23@gmail.com,Your Student Information System login code,"Hi Ciel Phantomhive,
+
+Enter this 6-digit code to finish logging in:
+
+199113
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-12-01 11:27:23
+86,haniaalonto23@gmail.com,Your Student Information System login code,"Hi Ciel Phantomhive,
+
+Enter this 6-digit code to finish logging in:
+
+927405
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-12-01 11:35:33
+87,haniaalonto23@gmail.com,Your Student Information System login code,"Hi Ciel Phantomhive,
+
+Enter this 6-digit code to finish logging in:
+
+836419
+
+This code expires in 10 minutes and can only be used once.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-12-01 12:01:30
+88,haniaalonto23@gmail.com,Please upload your Honorable dismissal / TOR (transferees only) again,"Hi Ciel,
+
+The registrar could not accept the file you uploaded: Doubled picture
+
+Upload a new file here:
+https://disabilities-kelkoo-metal-gains.trycloudflare.com/2-student-records/documents.php#doc-transfer
+
+College of Computer Studies · Student Information System",sent,2026-12-01 12:13:01
+89,kurtbusbusalt1@gmail.com,Verify your Student Information System email,"Hi Jomer Busbus,
+
+Enter this 6-digit code to finish creating your student account:
+
+155812
+
+This code expires in 10 minutes and can only be used once.
+Your student number is 2026-00057.
+
+If you didn't request this, ignore this email.
+
+College of Computer Studies",sent,2026-12-02 11:25:08
+90,kurtbusbusalt1@gmail.com,Your correction request was not approved,"Hi Jomer,
+
+Last name: no change.
+
+Review or submit a new request here:
+http://localhost:8086/2-student-records/requests.php#req-23
+
+College of Computer Studies · Student Information System",sent,2026-12-02 11:27:46

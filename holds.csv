@@ -1,0 +1,5 @@
+id,student_id,office,reason,amount,created_by,created_at,cleared_by,cleared_at,clear_note
+1,12,Guidance,Unreturned library books,50.0,3,2026-11-29 14:36:41,,,
+2,40,Accounting,Unpaid laboratory fee balance,1500.0,12,2026-11-29 16:10:48,,,
+3,51,Library,Overdue reference book,120.0,12,2026-11-29 16:10:48,,,
+4,50,Registrar,Missing Form 137 original copy,,12,2026-11-29 16:10:48,,,

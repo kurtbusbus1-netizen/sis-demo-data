@@ -1,0 +1,306 @@
+id,user_id,user_name,action,entity,entity_id,details,ip,created_at
+1,3,kurt busbuss,login,user,3,,::1,2026-11-28 17:25:28
+2,3,kurt busbuss,privacy_consent,user,3,,::1,2026-11-28 17:25:32
+3,11,Rosa Lopez,login,user,11,,::1,2026-11-28 17:25:43
+4,11,Rosa Lopez,privacy_consent,user,11,,::1,2026-11-28 17:25:45
+5,3,kurt busbuss,login,user,3,,::1,2026-11-28 17:27:58
+6,11,Rosa Lopez,login,user,11,,::1,2026-11-28 17:29:20
+7,11,Rosa Lopez,two_factor_enabled,user,11,,::1,2026-11-28 17:32:04
+8,5,Maria Santos,login,user,5,,::1,2026-11-28 17:34:48
+9,5,Maria Santos,privacy_consent,user,5,,::1,2026-11-28 17:34:57
+10,5,Maria Santos,registration_submitted,student,3,"{""term"":""1st Semester 2026-2027""}",::1,2026-11-28 17:35:22
+11,3,kurt busbuss,login,user,3,,::1,2026-11-29 10:40:39
+12,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 10:45:17
+13,5,Maria Santos,login,user,5,,::1,2026-11-29 10:45:17
+14,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 10:53:21
+15,11,Rosa Lopez,exam_schedule_saved,term,1,"{""kind"":""final"",""rows"":0}",::1,2026-11-29 10:59:16
+17,,System,email_verified,user,18,,::1,2026-11-29 11:07:01
+18,18,Test Verify,login,user,18,"{""email_code"":true}",::1,2026-11-29 11:07:02
+19,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 11:07:03
+20,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 11:07:04
+21,,System,student_signup,student,,"{""email"":""hackerim871@gmail.com"",""student_no"":""2026-00023""}",::1,2026-11-29 11:09:08
+23,,System,email_verified,user,20,,::1,2026-11-29 11:10:08
+25,,System,email_verified,user,21,,::1,2026-11-29 11:10:33
+26,21,Smoke Verify,login,user,21,"{""email_code"":true}",::1,2026-11-29 11:10:34
+27,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 11:10:36
+28,3,kurt busbuss,login,user,3,,::1,2026-11-29 11:11:22
+29,3,kurt busbuss,two_factor_enabled,user,3,,::1,2026-11-29 11:11:25
+31,,System,email_verified,user,22,,::1,2026-11-29 11:17:55
+32,22,Test Run2,login,user,22,"{""email_code"":true}",::1,2026-11-29 11:17:56
+33,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 11:17:57
+35,,System,email_verified,user,23,,::1,2026-11-29 11:18:34
+36,23,Test Run1,login,user,23,"{""email_code"":true}",::1,2026-11-29 11:18:35
+38,,System,email_verified,user,24,,::1,2026-11-29 11:18:37
+39,24,Test Run2,login,user,24,"{""email_code"":true}",::1,2026-11-29 11:18:37
+40,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 11:18:38
+41,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 11:19:08
+43,,System,email_verified,user,25,,::1,2026-11-29 11:45:34
+44,25,Test AppsScript,login,user,25,"{""email_code"":true}",::1,2026-11-29 11:45:35
+45,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 11:45:36
+46,,System,student_signup,student,,"{""email"":""kurtbusbus1+sis@gmail.com"",""student_no"":""2026-00024""}",::1,2026-11-29 11:51:54
+47,2,kurt busbus,login,user,2,"{""email_code"":true}",::1,2026-11-29 11:53:32
+48,2,kurt busbus,privacy_consent,user,2,,::1,2026-11-29 11:53:34
+50,,System,email_verified,user,27,,::1,2026-11-29 12:05:45
+51,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 12:05:52
+53,,System,email_verified,user,28,,::1,2026-11-29 12:06:11
+54,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 12:06:18
+55,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 12:08:53
+56,,System,student_signup,student,,"{""email"":""kurtbusbus1+pub@gmail.com"",""student_no"":""2026-00025""}",::1,2026-11-29 12:08:57
+57,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 12:10:08
+58,11,Rosa Lopez,curriculum_created,curriculum,2,"{""name"":""BSCS""}",::1,2026-11-29 12:12:07
+59,11,Rosa Lopez,logout_everywhere,user,11,,::1,2026-11-29 12:12:35
+60,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 12:13:04
+61,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 12:42:43
+62,11,Rosa Lopez,logout_everywhere,user,11,,::1,2026-11-29 12:45:15
+63,3,kurt busbuss,login,user,3,"{""two_factor"":true}",::1,2026-11-29 12:45:48
+64,2,kurt busbus,login,user,2,"{""email_code"":true}",::1,2026-11-29 12:46:52
+65,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 13:21:21
+66,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 13:27:16
+67,11,Rosa Lopez,curriculum_assigned,curriculum,2,"{""students"":5}",::1,2026-11-29 13:28:42
+68,11,Rosa Lopez,curriculum_assigned,curriculum,1,"{""students"":0}",::1,2026-11-29 13:29:39
+69,11,Rosa Lopez,curriculum_assigned,curriculum,2,"{""students"":0}",::1,2026-11-29 13:30:33
+70,11,Rosa Lopez,curriculum_assigned,curriculum,2,"{""students"":0}",::1,2026-11-29 13:32:01
+71,,System,student_signup,student,,"{""email"":""sercosoivanrey@gmail.com"",""student_no"":""2026-00026""}",::1,2026-11-29 13:35:24
+72,,System,email_verified,user,30,,::1,2026-11-29 13:35:49
+73,30,Ivan Rey Sercoso,privacy_consent,user,30,,::1,2026-11-29 13:35:56
+74,30,Ivan Rey Sercoso,document_uploaded,student,35,"{""type"":""psa""}",::1,2026-11-29 13:42:02
+75,30,Ivan Rey Sercoso,document_uploaded,student,35,"{""type"":""form138""}",::1,2026-11-29 13:42:11
+76,30,Ivan Rey Sercoso,document_uploaded,student,35,"{""type"":""good_moral""}",::1,2026-11-29 13:44:15
+77,30,Ivan Rey Sercoso,document_uploaded,student,35,"{""type"":""photo""}",::1,2026-11-29 13:44:34
+78,30,Ivan Rey Sercoso,data_export,student,35,,::1,2026-11-29 13:47:33
+79,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 13:47:43
+80,5,Maria Santos,document_uploaded,student,3,"{""type"":""psa""}",::1,2026-11-29 13:47:55
+81,5,Maria Santos,document_uploaded,student,3,"{""type"":""form138""}",::1,2026-11-29 13:47:55
+82,5,Maria Santos,document_uploaded,student,3,"{""type"":""transfer""}",::1,2026-11-29 13:47:55
+83,30,Ivan Rey Sercoso,enrolled,student,35,"{""section_id"":9}",::1,2026-11-29 13:48:00
+84,30,Ivan Rey Sercoso,enrolled,student,35,"{""section_id"":10}",::1,2026-11-29 13:48:05
+85,30,Ivan Rey Sercoso,enrolled,student,35,"{""section_id"":12}",::1,2026-11-29 13:48:06
+86,30,Ivan Rey Sercoso,enrolled,student,35,"{""section_id"":11}",::1,2026-11-29 13:48:07
+87,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 13:50:37
+88,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 13:53:54
+89,11,Rosa Lopez,document_viewed,student,35,"{""type"":""psa""}",::1,2026-11-29 13:54:09
+90,11,Rosa Lopez,document_viewed,student,35,"{""type"":""form138""}",::1,2026-11-29 13:54:13
+91,11,Rosa Lopez,document_viewed,student,35,"{""type"":""good_moral""}",::1,2026-11-29 13:54:15
+92,11,Rosa Lopez,document_viewed,student,35,"{""type"":""photo""}",::1,2026-11-29 13:54:21
+93,11,Rosa Lopez,document_viewed,student,35,"{""type"":""psa""}",::1,2026-11-29 13:54:25
+94,11,Rosa Lopez,document_viewed,student,35,"{""type"":""psa""}",::1,2026-11-29 13:54:50
+95,11,Rosa Lopez,document_verified,student,35,"{""type"":""psa""}",::1,2026-11-29 13:55:21
+96,11,Rosa Lopez,document_verified,student,35,"{""type"":""form138""}",::1,2026-11-29 13:55:24
+97,11,Rosa Lopez,document_verified,student,35,"{""type"":""good_moral""}",::1,2026-11-29 13:55:25
+98,11,Rosa Lopez,document_rejected,student,35,"{""type"":""photo""}",::1,2026-11-29 13:55:34
+99,30,Ivan Rey Sercoso,login,user,30,"{""email_code"":true}",::1,2026-11-29 13:57:21
+100,30,Ivan Rey Sercoso,document_uploaded,student,35,"{""type"":""photo""}",::1,2026-11-29 13:58:52
+101,30,Ivan Rey Sercoso,document_uploaded,student,35,"{""type"":""transfer""}",::1,2026-11-29 13:59:22
+102,,System,student_signup,student,,"{""email"":""imyeowoim@gmail.com"",""student_no"":""2026-00027""}",::1,2026-11-29 14:01:56
+103,,System,email_verified,user,31,,::1,2026-11-29 14:02:35
+104,31,Ivan2 Sercoso2,privacy_consent,user,31,,::1,2026-11-29 14:02:37
+105,31,Ivan2 Sercoso2,document_uploaded,student,36,"{""type"":""psa""}",::1,2026-11-29 14:04:06
+106,31,Ivan2 Sercoso2,document_uploaded,student,36,"{""type"":""form138""}",::1,2026-11-29 14:04:06
+107,31,Ivan2 Sercoso2,document_uploaded,student,36,"{""type"":""good_moral""}",::1,2026-11-29 14:04:06
+108,31,Ivan2 Sercoso2,document_uploaded,student,36,"{""type"":""photo""}",::1,2026-11-29 14:04:06
+109,31,Ivan2 Sercoso2,document_uploaded,student,36,"{""type"":""transfer""}",::1,2026-11-29 14:04:06
+110,2,kurt busbus,login,user,2,"{""email_code"":true}",::1,2026-11-29 14:04:10
+111,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 14:04:53
+112,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 14:05:26
+113,11,Rosa Lopez,document_rejected,student,35,"{""type"":""psa""}",::1,2026-11-29 14:06:23
+114,11,Rosa Lopez,document_rejected,student,35,"{""type"":""form138""}",::1,2026-11-29 14:06:56
+115,30,Ivan Rey Sercoso,login,user,30,"{""email_code"":true}",::1,2026-11-29 14:07:36
+116,30,Ivan Rey Sercoso,registration_submitted,student,35,"{""term"":""1st Semester 2026-2027""}",::1,2026-11-29 14:08:02
+117,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 14:08:38
+118,11,Rosa Lopez,document_verified,student,35,"{""type"":""photo""}",::1,2026-11-29 14:09:53
+119,11,Rosa Lopez,document_verified,student,35,"{""type"":""transfer""}",::1,2026-11-29 14:09:54
+120,11,Rosa Lopez,document_verified,student,35,"{""type"":""psa""}",::1,2026-11-29 14:09:57
+121,11,Rosa Lopez,document_verified,student,35,"{""type"":""form138""}",::1,2026-11-29 14:10:01
+122,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 14:10:16
+123,30,Ivan Rey Sercoso,login,user,30,"{""email_code"":true}",::1,2026-11-29 14:10:43
+128,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 14:14:03
+129,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 14:14:18
+133,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 14:15:35
+134,3,kurt busbuss,login,user,3,"{""two_factor"":true}",::1,2026-11-29 14:15:37
+135,12,Ana Cruz,login,user,12,,::1,2026-11-29 14:17:58
+136,12,Ana Cruz,privacy_consent,user,12,,::1,2026-11-29 14:18:00
+137,12,Ana Cruz,two_factor_enabled,user,12,,::1,2026-11-29 14:18:08
+138,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 14:22:50
+139,3,kurt busbuss,registration_finalized,student,35,"{""cor"":""COR-20261-000002""}",::1,2026-11-29 14:22:50
+155,12,Ana Cruz,registration_finalized,student,3,"{""cor"":""COR-20261-000001""}",::1,2026-11-29 14:23:38
+156,3,kurt busbuss,document_viewed,student,36,"{""type"":""good_moral""}",::1,2026-11-29 14:24:47
+157,3,kurt busbuss,document_viewed,student,36,"{""type"":""form138""}",::1,2026-11-29 14:24:47
+158,3,kurt busbuss,document_viewed,student,36,"{""type"":""photo""}",::1,2026-11-29 14:24:47
+159,3,kurt busbuss,document_viewed,student,36,"{""type"":""psa""}",::1,2026-11-29 14:24:47
+160,3,kurt busbuss,document_viewed,student,36,"{""type"":""transfer""}",::1,2026-11-29 14:24:47
+161,30,Ivan Rey Sercoso,login,user,30,"{""email_code"":true}",::1,2026-11-29 14:24:50
+162,30,Ivan Rey Sercoso,correction_requested,student,35,"{""field"":""first_name""}",::1,2026-11-29 14:26:26
+163,3,kurt busbuss,correction_approved,student,35,"{""field"":""first_name"",""from"":""Ivan Rey"",""to"":""IvanRey""}",::1,2026-11-29 14:27:15
+168,3,kurt busbuss,hold_placed,student,12,"{""office"":""Guidance"",""reason"":""Unreturned library books""}",::1,2026-11-29 14:36:41
+169,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 15:10:28
+170,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 15:12:47
+171,2,kurt busbus,login,user,2,"{""email_code"":true}",::1,2026-11-29 15:16:07
+172,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 15:16:12
+173,30,IvanRey Sercoso,login,user,30,"{""email_code"":true}",::1,2026-11-29 15:17:11
+174,,System,student_signup,student,,"{""email"":""beatriztristan91@gmail.com"",""student_no"":""2026-00028""}",::1,2026-11-29 15:17:38
+175,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 15:18:03
+176,,System,email_verified,user,32,,::1,2026-11-29 15:18:04
+177,,System,student_signup,student,,"{""email"":""haniaalonto01@gmail.com"",""student_no"":""2026-00029""}",::1,2026-11-29 15:18:12
+178,32,Tristan Beatriz,privacy_consent,user,32,,::1,2026-11-29 15:18:15
+179,2,kurt busbus,enrolled,student,1,"{""section_id"":9}",::1,2026-11-29 15:18:20
+180,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 15:21:21
+181,,System,student_signup,student,,"{""email"":""haniaalonto23@gmail.com"",""student_no"":""2026-00030""}",::1,2026-11-29 15:28:24
+182,,System,email_verified,user,34,,::1,2026-11-29 15:28:51
+183,34,Ciel Phantomhive,privacy_consent,user,34,,::1,2026-11-29 15:28:56
+188,11,Rosa Lopez,logout_everywhere,user,11,,::1,2026-11-29 16:01:20
+189,2,kurt busbus,login,user,2,"{""email_code"":true}",::1,2026-11-29 16:01:52
+190,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 16:04:27
+223,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 16:26:18
+224,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 16:38:48
+225,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 16:40:33
+226,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 16:42:44
+227,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 16:55:57
+228,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 16:55:58
+229,16,Dr. Villanueva,login,user,16,"{""two_factor"":true}",::1,2026-11-29 16:55:58
+230,14,Prof. Cruz,login,user,14,"{""two_factor"":true}",::1,2026-11-29 16:55:59
+231,17,Lorna Dizon,login,user,17,"{""two_factor"":true}",::1,2026-11-29 16:55:59
+232,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 16:56:08
+233,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 16:56:09
+234,16,Dr. Villanueva,login,user,16,"{""two_factor"":true}",::1,2026-11-29 16:56:09
+235,14,Prof. Cruz,login,user,14,"{""two_factor"":true}",::1,2026-11-29 16:56:09
+236,17,Lorna Dizon,login,user,17,"{""two_factor"":true}",::1,2026-11-29 16:56:10
+237,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 16:56:59
+238,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 16:56:59
+239,16,Dr. Villanueva,login,user,16,"{""two_factor"":true}",::1,2026-11-29 16:57:00
+240,14,Prof. Cruz,login,user,14,"{""two_factor"":true}",::1,2026-11-29 16:57:00
+241,17,Lorna Dizon,login,user,17,"{""two_factor"":true}",::1,2026-11-29 16:57:00
+242,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 16:57:01
+243,5,Maria Santos,enrolled,student,3,"{""section_id"":855}",::1,2026-11-29 16:57:01
+244,5,Maria Santos,dropped,student,3,"{""course"":""GE107""}",::1,2026-11-29 16:57:01
+245,7,Paolo Garcia,login,user,7,"{""email_code"":true}",::1,2026-11-29 16:57:01
+246,35,Sofia Aquino,login,user,35,"{""email_code"":true}",::1,2026-11-29 16:57:01
+247,36,Rafael Torres,login,user,36,"{""email_code"":true}",::1,2026-11-29 16:57:01
+248,37,Trisha Lim,login,user,37,"{""email_code"":true}",::1,2026-11-29 16:57:02
+249,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 16:57:25
+250,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 16:57:25
+251,14,Prof. Cruz,login,user,14,"{""two_factor"":true}",::1,2026-11-29 16:57:25
+252,16,Dr. Villanueva,login,user,16,"{""two_factor"":true}",::1,2026-11-29 16:57:25
+253,7,Paolo Garcia,login,user,7,"{""email_code"":true}",::1,2026-11-29 16:57:44
+254,35,Sofia Aquino,login,user,35,"{""email_code"":true}",::1,2026-11-29 16:57:45
+255,36,Rafael Torres,login,user,36,"{""email_code"":true}",::1,2026-11-29 16:57:45
+256,37,Trisha Lim,login,user,37,"{""email_code"":true}",::1,2026-11-29 16:57:45
+257,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 16:57:45
+258,17,Lorna Dizon,login,user,17,"{""two_factor"":true}",::1,2026-11-29 16:57:45
+259,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 16:58:51
+260,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 16:58:51
+261,16,Dr. Villanueva,login,user,16,"{""two_factor"":true}",::1,2026-11-29 16:58:52
+262,14,Prof. Cruz,login,user,14,"{""two_factor"":true}",::1,2026-11-29 16:58:52
+263,17,Lorna Dizon,login,user,17,"{""two_factor"":true}",::1,2026-11-29 16:58:52
+264,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 16:58:52
+265,5,Maria Santos,enrolled,student,3,"{""section_id"":1233}",::1,2026-11-29 16:58:53
+266,5,Maria Santos,dropped,student,3,"{""course"":""GE107""}",::1,2026-11-29 16:58:53
+267,7,Paolo Garcia,login,user,7,"{""email_code"":true}",::1,2026-11-29 16:58:53
+268,35,Sofia Aquino,login,user,35,"{""email_code"":true}",::1,2026-11-29 16:58:53
+269,36,Rafael Torres,login,user,36,"{""email_code"":true}",::1,2026-11-29 16:58:53
+270,37,Trisha Lim,login,user,37,"{""email_code"":true}",::1,2026-11-29 16:58:53
+271,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 17:00:06
+272,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 17:00:06
+273,16,Dr. Villanueva,login,user,16,"{""two_factor"":true}",::1,2026-11-29 17:00:06
+274,14,Prof. Cruz,login,user,14,"{""two_factor"":true}",::1,2026-11-29 17:00:07
+275,17,Lorna Dizon,login,user,17,"{""two_factor"":true}",::1,2026-11-29 17:00:07
+276,5,Maria Santos,login,user,5,"{""email_code"":true}",::1,2026-11-29 17:00:07
+277,7,Paolo Garcia,login,user,7,"{""email_code"":true}",::1,2026-11-29 17:00:07
+278,35,Sofia Aquino,login,user,35,"{""email_code"":true}",::1,2026-11-29 17:00:08
+279,36,Rafael Torres,login,user,36,"{""email_code"":true}",::1,2026-11-29 17:00:08
+280,37,Trisha Lim,login,user,37,"{""email_code"":true}",::1,2026-11-29 17:00:08
+281,11,Rosa Lopez,document_viewed,student,54,"{""type"":""photo""}",::1,2026-11-29 17:03:09
+282,11,Rosa Lopez,document_viewed,student,54,"{""type"":""psa""}",::1,2026-11-29 17:03:09
+283,11,Rosa Lopez,document_viewed,student,54,"{""type"":""good_moral""}",::1,2026-11-29 17:03:09
+284,11,Rosa Lopez,document_viewed,student,54,"{""type"":""photo""}",::1,2026-11-29 17:03:12
+285,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 17:10:14
+286,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-11-29 17:12:44
+333,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-29 20:25:07
+334,11,Rosa Lopez,document_viewed,student,40,"{""type"":""photo""}",::1,2026-11-29 20:25:46
+335,11,Rosa Lopez,document_viewed,student,40,"{""type"":""good_moral""}",::1,2026-11-29 20:25:46
+336,11,Rosa Lopez,document_viewed,student,40,"{""type"":""psa""}",::1,2026-11-29 20:25:46
+337,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-11-30 15:18:37
+338,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-01 10:12:19
+339,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-01 10:15:17
+340,12,Ana Cruz,login,user,12,"{""two_factor"":true}",::1,2026-12-01 10:15:48
+341,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-01 10:17:51
+342,11,Rosa Lopez,document_viewed,student,52,"{""type"":""psa""}",::1,2026-12-01 10:18:34
+343,11,Rosa Lopez,document_viewed,student,52,"{""type"":""photo""}",::1,2026-12-01 10:18:34
+344,11,Rosa Lopez,document_viewed,student,52,"{""type"":""good_moral""}",::1,2026-12-01 10:18:34
+345,11,Rosa Lopez,grade_entered,student,16,"{""course"":""CS101 BSCS-1A"",""from"":""—"",""to"":""2.75""}",::1,2026-12-01 10:19:44
+346,11,Rosa Lopez,grade_entered,student,11,"{""course"":""CS101 BSCS-1A"",""from"":""—"",""to"":""3.00""}",::1,2026-12-01 10:19:44
+347,11,Rosa Lopez,grades_submitted,section,29,"{""class"":""CS101 BSCS-1A""}",::1,2026-12-01 10:19:54
+348,11,Rosa Lopez,grades_approved,section,29,"{""class"":""CS101 BSCS-1A""}",::1,2026-12-01 10:20:00
+349,11,Rosa Lopez,schedule_unpublished,term,1,,::1,2026-12-01 10:21:08
+350,11,Rosa Lopez,schedule_published,term,1,,::1,2026-12-01 10:21:10
+351,,System,password_reset_requested,user,2,,::1,2026-12-01 10:34:21
+352,34,Ciel Phantomhive,login,user,34,"{""email_code"":true}",::1,2026-12-01 11:27:53
+353,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-01 11:32:08
+354,11,Rosa Lopez,advising_updated,student,39,"{""adviser"":14,""curriculum"":4,""graduating"":false}",::1,2026-12-01 11:32:56
+355,11,Rosa Lopez,enrolled_by_registrar,student,39,"{""section_id"":45}",::1,2026-12-01 11:33:37
+356,34,Ciel Phantomhive,login,user,34,"{""email_code"":true}",::1,2026-12-01 11:35:58
+357,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-01 11:37:21
+358,34,Ciel Phantomhive,login,user,34,"{""email_code"":true}",::1,2026-12-01 12:02:40
+359,34,Ciel Phantomhive,document_uploaded,student,39,"{""type"":""photo""}",::1,2026-12-01 12:10:00
+360,34,Ciel Phantomhive,document_uploaded,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:11:14
+361,34,Ciel Phantomhive,document_uploaded,student,39,"{""type"":""psa""}",::1,2026-12-01 12:11:26
+362,34,Ciel Phantomhive,document_uploaded,student,39,"{""type"":""form138""}",::1,2026-12-01 12:11:42
+363,34,Ciel Phantomhive,document_uploaded,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:11:50
+364,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-01 12:12:19
+365,11,Rosa Lopez,document_viewed,student,39,"{""type"":""form138""}",::1,2026-12-01 12:12:27
+366,11,Rosa Lopez,document_viewed,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:12:27
+367,11,Rosa Lopez,document_viewed,student,39,"{""type"":""psa""}",::1,2026-12-01 12:12:27
+368,11,Rosa Lopez,document_viewed,student,39,"{""type"":""photo""}",::1,2026-12-01 12:12:27
+369,11,Rosa Lopez,document_viewed,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:12:27
+370,11,Rosa Lopez,document_verified,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:12:32
+371,11,Rosa Lopez,document_viewed,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:12:32
+372,11,Rosa Lopez,document_viewed,student,39,"{""type"":""psa""}",::1,2026-12-01 12:12:32
+373,11,Rosa Lopez,document_viewed,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:12:32
+374,11,Rosa Lopez,document_viewed,student,39,"{""type"":""photo""}",::1,2026-12-01 12:12:32
+375,11,Rosa Lopez,document_viewed,student,39,"{""type"":""form138""}",::1,2026-12-01 12:12:32
+376,11,Rosa Lopez,document_verified,student,39,"{""type"":""form138""}",::1,2026-12-01 12:12:33
+377,11,Rosa Lopez,document_verified,student,39,"{""type"":""form138""}",::1,2026-12-01 12:12:33
+378,11,Rosa Lopez,document_viewed,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:12:34
+379,11,Rosa Lopez,document_viewed,student,39,"{""type"":""photo""}",::1,2026-12-01 12:12:34
+380,11,Rosa Lopez,document_viewed,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:12:34
+381,11,Rosa Lopez,document_viewed,student,39,"{""type"":""form138""}",::1,2026-12-01 12:12:34
+382,11,Rosa Lopez,document_viewed,student,39,"{""type"":""psa""}",::1,2026-12-01 12:12:34
+383,11,Rosa Lopez,document_verified,student,39,"{""type"":""psa""}",::1,2026-12-01 12:12:36
+384,11,Rosa Lopez,document_viewed,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:12:36
+385,11,Rosa Lopez,document_viewed,student,39,"{""type"":""photo""}",::1,2026-12-01 12:12:36
+386,11,Rosa Lopez,document_viewed,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:12:36
+387,11,Rosa Lopez,document_viewed,student,39,"{""type"":""form138""}",::1,2026-12-01 12:12:36
+388,11,Rosa Lopez,document_viewed,student,39,"{""type"":""psa""}",::1,2026-12-01 12:12:36
+389,11,Rosa Lopez,document_rejected,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:12:58
+390,11,Rosa Lopez,document_viewed,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:13:02
+391,11,Rosa Lopez,document_viewed,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:13:02
+392,11,Rosa Lopez,document_viewed,student,39,"{""type"":""psa""}",::1,2026-12-01 12:13:02
+393,11,Rosa Lopez,document_viewed,student,39,"{""type"":""form138""}",::1,2026-12-01 12:13:02
+394,11,Rosa Lopez,document_viewed,student,39,"{""type"":""photo""}",::1,2026-12-01 12:13:02
+395,11,Rosa Lopez,document_verified,student,39,"{""type"":""photo""}",::1,2026-12-01 12:13:08
+396,11,Rosa Lopez,document_viewed,student,39,"{""type"":""good_moral""}",::1,2026-12-01 12:13:09
+397,11,Rosa Lopez,document_viewed,student,39,"{""type"":""transfer""}",::1,2026-12-01 12:13:09
+398,11,Rosa Lopez,document_viewed,student,39,"{""type"":""form138""}",::1,2026-12-01 12:13:09
+399,11,Rosa Lopez,document_viewed,student,39,"{""type"":""photo""}",::1,2026-12-01 12:13:09
+400,11,Rosa Lopez,document_viewed,student,39,"{""type"":""psa""}",::1,2026-12-01 12:13:09
+401,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-01 21:50:35
+402,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-02 11:21:00
+403,,System,student_signup,student,,"{""email"":""kurtbusbusalt1@gmail.com"",""student_no"":""2026-00057""}",::1,2026-12-02 11:25:05
+404,,System,email_verified,user,38,,::1,2026-12-02 11:25:44
+405,38,Jomer Busbus,privacy_consent,user,38,,::1,2026-12-02 11:26:21
+406,38,Jomer Busbus,correction_requested,student,66,"{""field"":""last_name""}",::1,2026-12-02 11:27:24
+407,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-02 11:27:36
+408,11,Rosa Lopez,correction_rejected,student,66,"{""field"":""last_name"",""from"":""Busbus"",""to"":""BsuBsu""}",::1,2026-12-02 11:27:43
+409,11,Rosa Lopez,grade_entered,student,6,"{""course"":""CS102 BSCS-2A"",""from"":""—"",""to"":""1.00""}",::1,2026-12-02 11:30:05
+410,11,Rosa Lopez,grade_entered,student,49,"{""course"":""CS102 BSCS-2A"",""from"":""—"",""to"":""INC""}",::1,2026-12-02 11:30:05
+411,11,Rosa Lopez,grades_submitted,section,18,"{""class"":""CS102 BSCS-2A""}",::1,2026-12-02 11:30:05
+412,11,Rosa Lopez,curriculum_created,curriculum,5,"{""name"":""BSCS 2027""}",::1,2026-12-02 11:31:46
+413,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-02 14:09:42
+414,11,Rosa Lopez,document_viewed,student,54,"{""type"":""photo""}",::1,2026-12-02 14:13:13
+415,11,Rosa Lopez,document_viewed,student,54,"{""type"":""psa""}",::1,2026-12-02 14:13:13
+416,11,Rosa Lopez,document_viewed,student,54,"{""type"":""good_moral""}",::1,2026-12-02 14:13:13
+417,11,Rosa Lopez,document_viewed,student,54,"{""type"":""photo""}",::1,2026-12-02 14:13:18
+418,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-02 15:17:36
+419,11,Rosa Lopez,document_viewed,student,54,"{""type"":""photo""}",::1,2026-12-02 15:19:07
+420,11,Rosa Lopez,document_viewed,student,54,"{""type"":""psa""}",::1,2026-12-02 15:19:07
+421,11,Rosa Lopez,document_viewed,student,54,"{""type"":""good_moral""}",::1,2026-12-02 15:19:07
+422,11,Rosa Lopez,login,user,11,"{""two_factor"":true}",::1,2026-12-03 11:33:19

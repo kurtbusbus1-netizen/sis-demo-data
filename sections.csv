@@ -1,0 +1,254 @@
+id,course_id,term_id,code,instructor,room,capacity,instructor_user_id,grades_status,grades_submitted_at,grades_submitted_by,grades_approved_at,grades_approved_by
+1,1,1,BSIT-1A,Prof. Cruz,Lab 1,40,14,draft,,,,
+8,7,1,BSIT-1A,Prof. Cruz,Lab 2,40,14,draft,,,,
+9,3,1,GEN-1A,Prof. Lim,Room 201,45,,draft,,,,
+10,4,1,GEN-1A,Prof. Aquino,Room 202,45,,draft,,,,
+11,5,1,GEN-1A,Coach Navarro,Gymnasium,50,,draft,,,,
+12,6,1,GEN-1A,Prof. Soriano,AVR,60,,draft,,,,
+13,8,1,BSIT-2A,Prof. Cruz,Lab 2,40,14,draft,,,,
+14,10,1,BSIT-2A,Prof. Santos,Lab 3,35,16,draft,,,,
+15,11,1,BSIT-2A,Prof. Reyes,Lab 1,35,,draft,,,,
+16,11,1,BSIT-2B,Prof. Reyes,Lab 1,35,,draft,,,,
+17,12,1,BSIT-2A,Prof. Garcia,Lab 4,30,,draft,,,,
+18,14,1,BSCS-2A,Prof. Bautista,Room 203,40,,submitted,2026-12-02 11:30:05,11,,
+19,15,1,BSIS-1A,Prof. Villanueva,Room 204,40,16,draft,,,,
+20,16,1,BSEMC-1A,Prof. Dizon,Lab 4,35,,draft,,,,
+28,2,1,GEN-1A,Prof. Lim,Room 201,45,,draft,,,,
+29,13,1,BSCS-1A,Prof. Bautista,Room 203,40,,approved,2026-12-01 10:19:54,11,2026-12-01 10:20:00,11
+30,18,1,BSIS-2A,Dr. Villanueva,Room 204,35,16,draft,,,,
+31,19,1,BSEMC-2A,Prof. Dizon,Lab 4,35,,draft,,,,
+43,51,1,BSCS-1A,Prof. Cruz,Lab 3,35,14,draft,,,,
+44,70,1,BSIS-1A,Prof. Soriano,Room 204,40,,draft,,,,
+45,89,1,BSEMC-1A,Prof. Dizon,Lab 4,35,,draft,,,,
+46,22,1,GEN-2A,Prof. Aquino,Room 201,45,,draft,,,,
+47,23,1,GEN-2A,Prof. Lim,Room 202,45,,draft,,,,
+48,31,1,GEN-2A,Coach Navarro,Gymnasium,50,,draft,,,,
+49,17,1,BSCS-2A,Prof. Cruz,Lab 3,35,14,draft,,,,
+50,53,1,BSCS-2A,Prof. Bautista,Room 203,40,,draft,,,,
+51,54,1,BSCS-2A,Prof. Garcia,Room 202,40,,draft,,,,
+52,72,1,BSIS-2A,Prof. Soriano,Room 204,40,,draft,,,,
+53,73,1,BSIS-2A,Prof. Garcia,Lab 3,35,,draft,,,,
+54,91,1,BSEMC-2A,Prof. Dizon,Lab 4,35,,draft,,,,
+55,92,1,BSEMC-2A,Prof. Reyes,Lab 4,35,,draft,,,,
+56,27,1,GEN-3A,Prof. Torres,Room 201,45,,draft,,,,
+57,36,1,BSIT-3A,Prof. Garcia,Lab 3,35,,draft,,,,
+58,38,1,BSIT-3A,Dr. Villanueva,Lab 2,35,16,draft,,,,
+59,39,1,BSIT-3A,Prof. Cruz,Lab 2,35,14,draft,,,,
+60,40,1,BSIT-3A,Prof. Reyes,Lab 1,35,,draft,,,,
+61,58,1,BSCS-3A,Prof. Bautista,Room 203,40,,draft,,,,
+62,59,1,BSCS-3A,Prof. Bautista,Room 203,40,,draft,,,,
+63,60,1,BSCS-3A,Prof. Garcia,Lab 3,35,,draft,,,,
+64,61,1,BSCS-3A,Prof. Reyes,Room 201,40,,draft,,,,
+65,77,1,BSIS-3A,Dr. Villanueva,Room 204,40,16,draft,,,,
+66,78,1,BSIS-3A,Prof. Soriano,Room 204,40,,draft,,,,
+67,79,1,BSIS-3A,Prof. Garcia,Lab 2,35,,draft,,,,
+68,80,1,BSIS-3A,Prof. Soriano,Room 204,40,,draft,,,,
+69,96,1,BSEMC-3A,Prof. Dizon,AVR,45,,draft,,,,
+70,97,1,BSEMC-3A,Prof. Reyes,AVR,45,,draft,,,,
+71,98,1,BSEMC-3A,Prof. Reyes,Lab 1,35,,draft,,,,
+72,99,1,BSEMC-3A,Prof. Aquino,Room 202,40,,draft,,,,
+73,28,1,GEN-4A,Prof. Cruz,AVR,50,14,draft,,,,
+74,26,1,GEN-4A,Prof. Navarro,AVR,50,,draft,,,,
+75,44,1,BSIT-4A,Dr. Villanueva,Room 201,40,16,draft,,,,
+76,46,1,BSIT-4A,Prof. Lim,Room 203,40,,draft,,,,
+77,47,1,BSIT-4A,Prof. Reyes,Lab 1,35,,draft,,,,
+78,48,1,BSIT-4A,Prof. Garcia,Lab 2,35,,draft,,,,
+79,65,1,BSCS-4A,Prof. Bautista,Room 203,40,,draft,,,,
+80,66,1,BSCS-4A,Prof. Bautista,Lab 3,35,,draft,,,,
+81,67,1,BSCS-4A,Prof. Bautista,Room 203,40,,draft,,,,
+82,68,1,BSCS-4A,Prof. Reyes,Lab 2,35,,draft,,,,
+83,83,1,BSIS-4A,Dr. Villanueva,Room 204,40,16,draft,,,,
+84,84,1,BSIS-4A,Prof. Soriano,Room 204,40,,draft,,,,
+85,85,1,BSIS-4A,Prof. Soriano,Room 204,40,,draft,,,,
+86,102,1,BSEMC-4A,Prof. Dizon,AVR,45,,draft,,,,
+87,103,1,BSEMC-4A,Prof. Dizon,Lab 1,35,,draft,,,,
+88,104,1,BSEMC-4A,Prof. Lim,Room 202,40,,draft,,,,
+1601,4,4,GEN-1A,Prof. Aquino,Room 201,45,,draft,,,,
+1602,20,4,GEN-1A,Prof. Lim,Room 202,45,,draft,,,,
+1603,21,4,GEN-1A,Prof. Lim,Room 203,45,,draft,,,,
+1604,2,4,GEN-1B,Prof. Lim,Room 201,45,,draft,,,,
+1605,30,4,GEN-1A,Coach Navarro,Gymnasium,50,,draft,,,,
+1606,33,4,GEN-1A,Prof. Soriano,AVR,60,,draft,,,,
+1607,34,4,BSIT-1A,Prof. Cruz,Lab 1,40,14,draft,,,,
+1608,52,4,BSCS-1A,Prof. Bautista,Lab 2,40,,draft,,,,
+1609,71,4,BSIS-1A,Dr. Villanueva,Room 204,40,16,draft,,,,
+1610,90,4,BSEMC-1A,Prof. Dizon,Lab 4,35,,draft,,,,
+1611,23,4,GEN-2A,Prof. Lim,Room 201,45,,draft,,,,
+1612,24,4,GEN-2A,Prof. Aquino,Room 202,45,,draft,,,,
+1613,25,4,GEN-2A,Prof. Aquino,Room 202,45,,draft,,,,
+1614,32,4,GEN-2A,Coach Navarro,Gymnasium,50,,draft,,,,
+1615,9,4,BSIT-2A,Dr. Villanueva,Lab 2,40,16,draft,,,,
+1616,35,4,BSIT-2A,Prof. Garcia,Lab 4,35,,draft,,,,
+1617,37,4,BSIT-2A,Prof. Reyes,Lab 1,35,,draft,,,,
+1618,37,4,BSIT-2W,Prof. Cruz,Lab 3,2,14,draft,,,,
+1619,55,4,BSCS-2A,Prof. Bautista,Room 203,40,,draft,,,,
+1620,56,4,BSCS-2A,Prof. Cruz,Lab 2,40,14,draft,,,,
+1621,57,4,BSCS-2A,Prof. Bautista,Room 203,40,,draft,,,,
+1622,74,4,BSIS-2A,Prof. Soriano,Room 204,40,,draft,,,,
+1623,75,4,BSIS-2A,Dr. Villanueva,Room 204,40,16,draft,,,,
+1624,76,4,BSIS-2A,Prof. Garcia,Lab 3,35,,draft,,,,
+1625,93,4,BSEMC-2A,Prof. Dizon,Lab 4,35,,draft,,,,
+1626,94,4,BSEMC-2A,Prof. Dizon,AVR,40,,draft,,,,
+1627,95,4,BSEMC-2A,Prof. Reyes,Lab 4,35,,draft,,,,
+1628,2,7,GEN-H,Prof. Faculty 1,Room 201,35,,approved,,,2026-01-05 17:00:00,16
+1629,3,7,GEN-H,Prof. Faculty 2,Room 202,35,,approved,,,2026-01-05 17:00:00,16
+1630,1,7,BSIT-H,Prof. Cruz,Room 203,35,14,approved,,,2026-01-05 17:00:00,16
+1631,7,7,BSIT-H,Faculty #103,Room 204,35,,approved,,,2026-01-05 17:00:00,16
+1632,5,7,GEN-H,Prof. Faculty 5,Gymnasium,35,,approved,,,2026-01-05 17:00:00,16
+1633,6,7,GEN-H,Prof. Faculty 6,AVR,35,,approved,,,2026-01-05 17:00:00,16
+1634,4,3,GEN-H,Prof. Faculty 1,Room 201,35,,approved,,,2026-06-15 17:00:00,16
+1635,20,3,GEN-H,Prof. Faculty 2,Room 202,35,,approved,,,2026-06-15 17:00:00,16
+1636,21,3,GEN-H,Prof. Faculty 3,Room 203,35,,approved,,,2026-06-15 17:00:00,16
+1637,34,3,BSIT-H,Prof. Faculty 4,Room 204,35,,approved,,,2026-06-15 17:00:00,16
+1638,30,3,GEN-H,Prof. Faculty 5,Gymnasium,35,,approved,,,2026-06-15 17:00:00,16
+1639,33,3,GEN-H,Prof. Faculty 6,AVR,35,,approved,,,2026-06-15 17:00:00,16
+1640,4,7,GEN-H,Faculty #106,Lab 3,35,,approved,,,2026-01-05 17:00:00,16
+1641,13,7,BSCS-H,Faculty #107,Lab 4,35,,approved,,,2026-01-05 17:00:00,16
+1642,51,7,BSCS-H,Prof. Faculty 3,Room 201,35,,approved,,,2026-01-05 17:00:00,16
+1643,2,3,GEN-H,Faculty #106,Lab 3,35,,approved,,,2026-06-15 17:00:00,16
+1644,52,3,BSCS-H,Faculty #107,Lab 4,35,,approved,,,2026-06-15 17:00:00,16
+1645,15,7,BSIS-H,Dr. Villanueva,Room 202,35,16,approved,,,2026-01-05 17:00:00,16
+1646,70,7,BSIS-H,Prof. Faculty 5,Room 203,35,,approved,,,2026-01-05 17:00:00,16
+1647,71,3,BSIS-H,Prof. Faculty 3,Room 201,35,,approved,,,2026-06-15 17:00:00,16
+1648,16,7,BSEMC-H,Prof. Faculty 6,Room 204,35,,approved,,,2026-01-05 17:00:00,16
+1649,89,7,BSEMC-H,Prof. Faculty 1,Lab 1,35,,approved,,,2026-01-05 17:00:00,16
+1650,90,3,BSEMC-H,Prof. Faculty 4,Room 202,35,,approved,,,2026-06-15 17:00:00,16
+1651,27,5,GEN-H,Prof. Faculty 1,Room 201,35,,approved,,,2025-01-06 17:00:00,16
+1652,36,5,BSIT-H,Prof. Faculty 2,Room 202,35,,approved,,,2025-01-06 17:00:00,16
+1653,38,5,BSIT-H,Dr. Villanueva,Room 203,35,16,approved,,,2025-01-06 17:00:00,16
+1654,39,5,BSIT-H,Prof. Faculty 4,Room 204,35,,approved,,,2025-01-06 17:00:00,16
+1655,40,5,BSIT-H,Prof. Faculty 5,Lab 1,35,,approved,,,2025-01-06 17:00:00,16
+1656,26,6,GEN-H,Prof. Faculty 1,Room 201,35,,approved,,,2025-06-16 17:00:00,16
+1657,41,6,BSIT-H,Prof. Faculty 2,Room 202,35,,approved,,,2025-06-16 17:00:00,16
+1658,42,6,BSIT-H,Prof. Faculty 3,Room 203,35,,approved,,,2025-06-16 17:00:00,16
+1659,43,6,BSIT-H,Prof. Faculty 4,Room 204,35,,approved,,,2025-06-16 17:00:00,16
+1660,50,6,BSIT-H,Prof. Faculty 5,Lab 1,35,,approved,,,2025-06-16 17:00:00,16
+1661,28,7,BSCS-H,Prof. Faculty 2,Lab 2,35,,approved,,,2026-01-05 17:00:00,16
+1662,44,7,BSIT-H,Faculty #115,Lab 3,35,,approved,,,2026-01-05 17:00:00,16
+1663,46,7,BSIT-H,Prof. Faculty 4,Lab 4,35,,approved,,,2026-01-05 17:00:00,16
+1664,47,7,BSIT-H,Prof. Faculty 5,Room 201,35,,approved,,,2026-01-05 17:00:00,16
+1665,48,7,BSIT-H,Prof. Faculty 6,Room 202,35,,approved,,,2026-01-05 17:00:00,16
+1666,29,3,BSCS-H,Prof. Faculty 5,Room 203,35,,approved,,,2026-06-15 17:00:00,16
+1667,45,3,BSIT-H,Prof. Faculty 6,Room 204,35,,approved,,,2026-06-15 17:00:00,16
+1668,49,3,BSIT-H,Prof. Faculty 1,Lab 1,35,,approved,,,2026-06-15 17:00:00,16
+1669,2,5,GEN-H,Prof. Faculty 6,Lab 2,35,,approved,,,2025-01-06 17:00:00,16
+1670,3,5,GEN-H,Faculty #106,Lab 3,35,,approved,,,2025-01-06 17:00:00,16
+1671,1,5,BSIT-H,Prof. Cruz,Lab 4,35,14,approved,,,2025-01-06 17:00:00,16
+1672,7,5,BSIT-H,Prof. Cruz,Room 201,35,14,approved,,,2025-01-06 17:00:00,16
+1673,5,5,GEN-H,Prof. Faculty 4,Gymnasium,35,,approved,,,2025-01-06 17:00:00,16
+1674,6,5,GEN-H,Prof. Faculty 5,AVR,35,,approved,,,2025-01-06 17:00:00,16
+1675,4,6,GEN-H,Prof. Faculty 6,Lab 2,35,,approved,,,2025-06-16 17:00:00,16
+1676,20,6,GEN-H,Faculty #106,Lab 3,35,,approved,,,2025-06-16 17:00:00,16
+1677,21,6,GEN-H,Faculty #107,Lab 4,35,,approved,,,2025-06-16 17:00:00,16
+1678,34,6,BSIT-H,Prof. Faculty 3,Room 201,35,,approved,,,2025-06-16 17:00:00,16
+1679,30,6,GEN-H,Prof. Faculty 4,Gymnasium,35,,approved,,,2025-06-16 17:00:00,16
+1680,33,6,GEN-H,Prof. Faculty 5,AVR,35,,approved,,,2025-06-16 17:00:00,16
+1681,22,7,GEN-H,Prof. Faculty 1,Room 203,35,,approved,,,2026-01-05 17:00:00,16
+1682,8,7,BSIT-H,Prof. Cruz,Room 204,35,14,approved,,,2026-01-05 17:00:00,16
+1683,10,7,BSIT-H,Dr. Villanueva,Lab 1,35,16,approved,,,2026-01-05 17:00:00,16
+1684,11,7,BSIT-H,Prof. Faculty 4,Lab 2,35,,approved,,,2026-01-05 17:00:00,16
+1685,12,7,BSIT-H,Faculty #124,Lab 3,35,,approved,,,2026-01-05 17:00:00,16
+1686,31,7,GEN-H,Prof. Faculty 6,Gymnasium,35,,approved,,,2026-01-05 17:00:00,16
+1687,23,3,GEN-H,Prof. Faculty 2,Lab 2,35,,approved,,,2026-06-15 17:00:00,16
+1688,24,3,GEN-H,Faculty #115,Lab 3,35,,approved,,,2026-06-15 17:00:00,16
+1689,25,3,GEN-H,Faculty #116,Lab 4,35,,approved,,,2026-06-15 17:00:00,16
+1690,9,3,BSIT-H,Prof. Faculty 5,Room 201,35,,approved,,,2026-06-15 17:00:00,16
+1691,35,3,BSIT-H,Prof. Faculty 6,Room 202,35,,approved,,,2026-06-15 17:00:00,16
+1692,37,3,BSIT-H,Prof. Faculty 1,Room 203,35,,approved,,,2026-06-15 17:00:00,16
+1693,32,3,GEN-H,Prof. Faculty 2,Gymnasium,35,,approved,,,2026-06-15 17:00:00,16
+1694,4,5,GEN-H,Prof. Faculty 6,Room 204,35,,approved,,,2025-01-06 17:00:00,16
+1695,13,5,BSCS-H,Prof. Faculty 1,Lab 1,35,,approved,,,2025-01-06 17:00:00,16
+1696,51,5,BSCS-H,Prof. Faculty 2,Lab 2,35,,approved,,,2025-01-06 17:00:00,16
+1697,2,6,GEN-H,Prof. Faculty 6,Room 204,35,,approved,,,2025-06-16 17:00:00,16
+1698,52,6,BSCS-H,Prof. Faculty 1,Lab 1,35,,approved,,,2025-06-16 17:00:00,16
+1699,14,7,BSCS-H,Prof. Faculty 1,Room 201,35,,approved,,,2026-01-05 17:00:00,16
+1700,17,7,BSCS-H,Prof. Faculty 2,Room 202,35,,approved,,,2026-01-05 17:00:00,16
+1701,53,7,BSCS-H,Prof. Cruz,Room 203,35,14,approved,,,2026-01-05 17:00:00,16
+1702,54,7,BSCS-H,Faculty #128,Room 204,35,,approved,,,2026-01-05 17:00:00,16
+1703,55,3,BSCS-H,Prof. Faculty 3,Lab 1,35,,approved,,,2026-06-15 17:00:00,16
+1704,56,3,BSCS-H,Prof. Faculty 4,Lab 2,35,,approved,,,2026-06-15 17:00:00,16
+1705,57,3,BSCS-H,Faculty #124,Lab 3,35,,approved,,,2026-06-15 17:00:00,16
+1706,22,5,GEN-H,Prof. Faculty 3,Lab 3,35,,approved,,,2025-01-06 17:00:00,16
+1707,8,5,BSIT-H,Faculty #115,Lab 4,35,,approved,,,2025-01-06 17:00:00,16
+1708,10,5,BSIT-H,Dr. Villanueva,Room 201,35,16,approved,,,2025-01-06 17:00:00,16
+1709,11,5,BSIT-H,Prof. Faculty 6,Room 202,35,,approved,,,2025-01-06 17:00:00,16
+1710,12,5,BSIT-H,Prof. Cruz,Room 203,35,14,approved,,,2025-01-06 17:00:00,16
+1711,31,5,GEN-H,Prof. Faculty 2,Gymnasium,35,,approved,,,2025-01-06 17:00:00,16
+1712,23,6,GEN-H,Prof. Faculty 2,Lab 2,35,,approved,,,2025-06-16 17:00:00,16
+1713,24,6,GEN-H,Faculty #115,Lab 3,35,,approved,,,2025-06-16 17:00:00,16
+1714,25,6,GEN-H,Prof. Faculty 4,Lab 4,35,,approved,,,2025-06-16 17:00:00,16
+1715,9,6,BSIT-H,Prof. Faculty 5,Room 201,35,,approved,,,2025-06-16 17:00:00,16
+1716,35,6,BSIT-H,Prof. Faculty 6,Room 202,35,,approved,,,2025-06-16 17:00:00,16
+1717,37,6,BSIT-H,Prof. Faculty 1,Room 203,35,,approved,,,2025-06-16 17:00:00,16
+1718,32,6,GEN-H,Prof. Faculty 2,Gymnasium,35,,approved,,,2025-06-16 17:00:00,16
+1719,27,7,GEN-H,Prof. Faculty 5,Lab 1,35,,approved,,,2026-01-05 17:00:00,16
+1720,36,7,BSIT-H,Prof. Faculty 6,Lab 2,35,,approved,,,2026-01-05 17:00:00,16
+1721,38,7,BSIT-H,Faculty #133,Lab 3,35,,approved,,,2026-01-05 17:00:00,16
+1722,39,7,BSIT-H,Faculty #132,Lab 4,35,,approved,,,2026-01-05 17:00:00,16
+1723,40,7,BSIT-H,Prof. Faculty 3,Room 201,35,,approved,,,2026-01-05 17:00:00,16
+1724,26,3,GEN-H,Faculty #125,Lab 4,35,,approved,,,2026-06-15 17:00:00,16
+1725,41,3,BSIT-H,Prof. Faculty 1,Room 201,35,,approved,,,2026-06-15 17:00:00,16
+1726,42,3,BSIT-H,Prof. Faculty 2,Room 202,35,,approved,,,2026-06-15 17:00:00,16
+1727,43,3,BSIT-H,Prof. Faculty 3,Room 203,35,,approved,,,2026-06-15 17:00:00,16
+1728,50,3,BSIT-H,Prof. Faculty 4,Room 204,35,,approved,,,2026-06-15 17:00:00,16
+1729,14,5,BSCS-H,Prof. Faculty 3,Lab 1,35,,approved,,,2025-01-06 17:00:00,16
+1730,17,5,BSCS-H,Prof. Faculty 4,Lab 2,35,,approved,,,2025-01-06 17:00:00,16
+1731,53,5,BSCS-H,Faculty #123,Lab 3,35,,approved,,,2025-01-06 17:00:00,16
+1732,54,5,BSCS-H,Faculty #124,Lab 4,35,,approved,,,2025-01-06 17:00:00,16
+1733,55,6,BSCS-H,Prof. Faculty 3,Lab 1,35,,approved,,,2025-06-16 17:00:00,16
+1734,56,6,BSCS-H,Prof. Faculty 4,Lab 2,35,,approved,,,2025-06-16 17:00:00,16
+1735,57,6,BSCS-H,Faculty #124,Lab 3,35,,approved,,,2025-06-16 17:00:00,16
+1736,58,7,BSCS-H,Prof. Faculty 4,Room 202,35,,approved,,,2026-01-05 17:00:00,16
+1737,59,7,BSCS-H,Prof. Faculty 5,Room 203,35,,approved,,,2026-01-05 17:00:00,16
+1738,60,7,BSCS-H,Faculty #137,Room 204,35,,approved,,,2026-01-05 17:00:00,16
+1739,61,7,BSCS-H,Prof. Faculty 1,Lab 1,35,,approved,,,2026-01-05 17:00:00,16
+1740,62,3,BSCS-H,Prof. Faculty 5,Lab 1,35,,approved,,,2026-06-15 17:00:00,16
+1741,63,3,BSCS-H,Prof. Faculty 6,Lab 2,35,,approved,,,2026-06-15 17:00:00,16
+1742,64,3,BSCS-H,Faculty #133,Lab 3,35,,approved,,,2026-06-15 17:00:00,16
+1743,15,5,BSIS-H,Dr. Villanueva,Room 201,35,16,approved,,,2025-01-06 17:00:00,16
+1744,70,5,BSIS-H,Prof. Faculty 2,Room 202,35,,approved,,,2025-01-06 17:00:00,16
+1745,71,6,BSIS-H,Faculty #124,Lab 4,35,,approved,,,2025-06-16 17:00:00,16
+1746,23,7,GEN-H,Prof. Faculty 2,Lab 2,35,,approved,,,2026-01-05 17:00:00,16
+1747,18,7,BSIS-H,Faculty #142,Lab 3,35,,approved,,,2026-01-05 17:00:00,16
+1748,72,7,BSIS-H,Faculty #141,Lab 4,35,,approved,,,2026-01-05 17:00:00,16
+1749,73,7,BSIS-H,Prof. Faculty 5,Room 201,35,,approved,,,2026-01-05 17:00:00,16
+1750,74,3,BSIS-H,Faculty #134,Lab 4,35,,approved,,,2026-06-15 17:00:00,16
+1751,75,3,BSIS-H,Prof. Faculty 3,Room 201,35,,approved,,,2026-06-15 17:00:00,16
+1752,76,3,BSIS-H,Prof. Faculty 4,Room 202,35,,approved,,,2026-06-15 17:00:00,16
+1753,16,5,BSEMC-H,Prof. Faculty 3,Room 203,35,,approved,,,2025-01-06 17:00:00,16
+1754,89,5,BSEMC-H,Prof. Faculty 4,Room 204,35,,approved,,,2025-01-06 17:00:00,16
+1755,90,6,BSEMC-H,Prof. Faculty 1,Room 201,35,,approved,,,2025-06-16 17:00:00,16
+1756,19,7,BSEMC-H,Prof. Faculty 6,Room 202,35,,approved,,,2026-01-05 17:00:00,16
+1757,91,7,BSEMC-H,Prof. Faculty 1,Room 203,35,,approved,,,2026-01-05 17:00:00,16
+1758,92,7,BSEMC-H,Prof. Faculty 2,Room 204,35,,approved,,,2026-01-05 17:00:00,16
+1759,93,3,BSEMC-H,Prof. Faculty 5,Room 203,35,,approved,,,2026-06-15 17:00:00,16
+1760,94,3,BSEMC-H,Prof. Faculty 6,Room 204,35,,approved,,,2026-06-15 17:00:00,16
+1761,95,3,BSEMC-H,Prof. Faculty 1,Lab 1,35,,approved,,,2026-06-15 17:00:00,16
+1762,23,5,GEN-H,Prof. Faculty 5,Lab 1,35,,approved,,,2025-01-06 17:00:00,16
+1763,18,5,BSIS-H,Faculty #129,Lab 2,35,,approved,,,2025-01-06 17:00:00,16
+1764,72,5,BSIS-H,Faculty #132,Lab 3,35,,approved,,,2025-01-06 17:00:00,16
+1765,73,5,BSIS-H,Faculty #133,Lab 4,35,,approved,,,2025-01-06 17:00:00,16
+1766,74,6,BSIS-H,Prof. Faculty 2,Room 202,35,,approved,,,2025-06-16 17:00:00,16
+1767,75,6,BSIS-H,Prof. Faculty 3,Room 203,35,,approved,,,2025-06-16 17:00:00,16
+1768,76,6,BSIS-H,Prof. Faculty 4,Room 204,35,,approved,,,2025-06-16 17:00:00,16
+1769,77,7,BSIS-H,Dr. Villanueva,Lab 1,35,16,approved,,,2026-01-05 17:00:00,16
+1770,78,7,BSIS-H,Prof. Faculty 4,Lab 2,35,,approved,,,2026-01-05 17:00:00,16
+1771,79,7,BSIS-H,Faculty #151,Lab 3,35,,approved,,,2026-01-05 17:00:00,16
+1772,80,7,BSIS-H,Faculty #150,Lab 4,35,,approved,,,2026-01-05 17:00:00,16
+1773,108,3,GEN-H,Prof. Faculty 2,Lab 2,35,,approved,,,2026-06-15 17:00:00,16
+1774,81,3,BSIS-H,Faculty #142,Lab 3,35,,approved,,,2026-06-15 17:00:00,16
+1775,82,3,BSIS-H,Faculty #143,Lab 4,35,,approved,,,2026-06-15 17:00:00,16
+1776,88,3,BSIS-H,Prof. Faculty 5,Room 201,35,,approved,,,2026-06-15 17:00:00,16
+1777,19,5,BSEMC-H,Prof. Faculty 3,Room 201,35,,approved,,,2025-01-06 17:00:00,16
+1778,91,5,BSEMC-H,Prof. Faculty 4,Room 202,35,,approved,,,2025-01-06 17:00:00,16
+1779,92,5,BSEMC-H,Prof. Faculty 5,Room 203,35,,approved,,,2025-01-06 17:00:00,16
+1780,93,6,BSEMC-H,Prof. Faculty 5,Lab 1,35,,approved,,,2025-06-16 17:00:00,16
+1781,94,6,BSEMC-H,Prof. Faculty 6,Lab 2,35,,approved,,,2025-06-16 17:00:00,16
+1782,95,6,BSEMC-H,Faculty #133,Lab 3,35,,approved,,,2025-06-16 17:00:00,16
+1783,96,7,BSEMC-H,Prof. Faculty 1,Room 201,35,,approved,,,2026-01-05 17:00:00,16
+1784,97,7,BSEMC-H,Prof. Faculty 2,Room 202,35,,approved,,,2026-01-05 17:00:00,16
+1785,98,7,BSEMC-H,Prof. Faculty 3,Room 203,35,,approved,,,2026-01-05 17:00:00,16
+1786,99,7,BSEMC-H,Prof. Faculty 4,Room 204,35,,approved,,,2026-01-05 17:00:00,16
+1787,100,3,BSEMC-H,Prof. Faculty 6,Room 202,35,,approved,,,2026-06-15 17:00:00,16
+1788,101,3,BSEMC-H,Prof. Faculty 1,Room 203,35,,approved,,,2026-06-15 17:00:00,16
+1789,107,3,BSEMC-H,Prof. Faculty 2,Room 204,35,,approved,,,2026-06-15 17:00:00,16

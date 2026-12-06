@@ -1,0 +1,110 @@
+id,code,title,units,description,program_id
+1,IT101,Introduction to Computing,3.0,,1
+2,GE101,Purposive Communication,3.0,,
+3,GE102,Mathematics in the Modern World,3.0,,
+4,GE103,Understanding the Self,3.0,,
+5,PE101,Physical Fitness and Wellness,2.0,,
+6,NSTP1,National Service Training Program 1,3.0,,
+7,IT102,Computer Programming 1,3.0,,1
+8,IT201,Computer Programming 2,3.0,,1
+9,IT202,Data Structures and Algorithms,3.0,,1
+10,IT203,Database Management Systems,3.0,,1
+11,IT204,Web Systems and Technologies,3.0,,1
+12,IT205,Networking 1,3.0,,1
+13,CS101,Discrete Structures,3.0,,2
+14,CS102,Design and Analysis of Algorithms,3.0,,2
+15,IS101,Fundamentals of Information Systems,3.0,,3
+16,EMC101,Introduction to Multimedia,3.0,,4
+17,CS201,Object-Oriented Programming,3.0,,2
+18,IS201,Enterprise Architecture,3.0,,3
+19,EMC201,2D Digital Animation,3.0,,4
+20,GE104,Readings in Philippine History,3.0,,
+21,GE105,Ethics,3.0,,
+22,GE106,"Science, Technology, and Society",3.0,,
+23,GE107,The Contemporary World,3.0,,
+24,GE108,Art Appreciation,3.0,,
+25,GE109,Living in the IT Era,3.0,,
+26,GE201,Technopreneurship and Innovation,3.0,,
+27,GE301,Quantitative Methods in Computing,3.0,,
+28,CS_ELEC1,Cloud and DevOps Essentials,3.0,,
+29,CS_ELEC2,Special Topics in Computing,3.0,,
+30,PE102,Rhythmic Activities and Sports,2.0,,
+31,PE201,Dual Sports and Recreation,2.0,,
+32,PE202,Team Sports and Fitness,2.0,,
+33,NSTP2,National Service Training Program 2,3.0,,
+34,IT103,Discrete Mathematics for IT,3.0,,1
+35,IT206,Networking 2,3.0,,1
+36,IT207,Information Assurance and Security 1,3.0,,1
+37,IT208,Human Computer Interaction,3.0,,1
+38,IT301,Systems Integration and Architecture,3.0,,1
+39,IT302,Platform Technologies,3.0,,1
+40,IT303,Mobile Application Development,3.0,,1
+41,IT304,Systems Administration and Maintenance,3.0,,1
+42,IT305,Integrative Programming and Technologies,3.0,,1
+43,IT306,IT Research Methods,3.0,,1
+44,IT401,IT Capstone Project 1,3.0,,1
+45,IT402,IT Practicum / Internship,6.0,,1
+46,IT403,Social and Professional Issues in IT,3.0,,1
+47,IT404,Advanced Database Systems,3.0,,1
+48,IT405,Cloud Computing Architecture,3.0,,1
+49,IT406,IT Capstone Project 2,3.0,,1
+50,IT407,Emerging Trends in IT,3.0,,1
+51,CS103,Fundamentals of Programming,3.0,,2
+52,CS104,Intermediate Programming,3.0,,2
+53,CS202,Operating Systems,3.0,,2
+54,CS203,Computer Architecture and Organization,3.0,,2
+55,CS204,Data Structures for Computer Science,3.0,,2
+56,CS205,Information Management,3.0,,2
+57,CS206,Programming Languages,3.0,,2
+58,CS301,Software Engineering,3.0,,2
+59,CS302,Automata Theory and Formal Languages,3.0,,2
+60,CS303,Artificial Intelligence,3.0,,2
+61,CS304,Computer Networks,3.0,,2
+62,CS305,Compiler Construction,3.0,,2
+63,CS306,Parallel and Distributed Computing,3.0,,2
+64,CS307,CS Research Methods,3.0,,2
+65,CS401,CS Thesis Writing 1,3.0,,2
+66,CS402,Machine Learning Fundamentals,3.0,,2
+67,CS403,Information Security,3.0,,2
+68,CS404,Graphics and Visual Computing,3.0,,2
+69,CS405,CS Thesis Writing 2,3.0,,2
+70,IS102,Organization and Management Concepts,3.0,,3
+71,IS103,Computer Programming for IS,3.0,,3
+72,IS202,Business Process Management,3.0,,3
+73,IS203,Database Design for Business,3.0,,3
+74,IS204,Financial Management Systems,3.0,,3
+75,IS205,IS Strategy and Governance,3.0,,3
+76,IS206,Systems Analysis and Design,3.0,,3
+77,IS301,IS Project Management,3.0,,3
+78,IS302,IT Infrastructure and Network Ops,3.0,,3
+79,IS303,Business Intelligence and Analytics,3.0,,3
+80,IS304,Enterprise Resource Planning,3.0,,3
+81,IS305,E-Commerce Systems,3.0,,3
+82,IS306,IS Research Methods,3.0,,3
+83,IS401,IS Capstone Project 1,3.0,,3
+84,IS402,IT Audit and Controls,3.0,,3
+85,IS403,Knowledge Management Systems,3.0,,3
+86,IS404,IS Practicum / Internship,6.0,,3
+87,IS405,IS Capstone Project 2,3.0,,3
+88,IS406,IT Service Management,3.0,,3
+89,EMC102,Drawing and Perspective,3.0,,4
+90,EMC103,Scripting for Interactive Media,3.0,,4
+91,EMC202,3D Modeling and Texturing,3.0,,4
+92,EMC203,Usability and Game Mechanics,3.0,,4
+93,EMC204,3D Animation and Rigging,3.0,,4
+94,EMC205,Sound and Motion Graphics,3.0,,4
+95,EMC206,Web Design and Storytelling,3.0,,4
+96,EMC301,Game Design and Prototyping,3.0,,4
+97,EMC302,Audio-Visual Production,3.0,,4
+98,EMC303,Texture and Shader Design,3.0,,4
+99,EMC304,Storyboarding and Scriptwriting,3.0,,4
+100,EMC305,Artificial Intelligence in Games,3.0,,4
+101,EMC306,EMC Research Methods,3.0,,4
+102,EMC401,EMC Capstone Project 1,3.0,,4
+103,EMC402,Game Engine Development,3.0,,4
+104,EMC403,Portfolio and Studio Management,3.0,,4
+105,EMC404,EMC Practicum / Internship,6.0,,4
+106,EMC405,EMC Capstone Project 2,3.0,,4
+107,EMC406,Interactive Exhibit Design,3.0,,4
+108,GE202,"Cyberlaw, Data Privacy, and Ethics",3.0,,
+109,CS406,CS Practicum / Internship,6.0,,2
