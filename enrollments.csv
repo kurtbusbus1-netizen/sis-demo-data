@@ -1,9 +1,4 @@
 id,student_id,section_id,status,grade,enrolled_at,updated_at
-127,35,9,enrolled,,2026-11-29 13:48:00,
-128,35,10,enrolled,,2026-11-29 13:48:05,
-129,35,12,enrolled,,2026-11-29 13:48:06,
-130,35,11,enrolled,,2026-11-29 13:48:07,
-131,1,9,enrolled,,2026-11-29 15:18:20,
 5922,3,1628,enrolled,1.25,2025-08-11 09:00:00,
 5923,3,1629,enrolled,1.50,2025-08-11 09:00:00,
 5924,3,1630,enrolled,1.50,2025-08-11 09:00:00,
@@ -710,4 +705,3 @@ id,student_id,section_id,status,grade,enrolled_at,updated_at
 6625,8,1603,enrolled,,2026-11-29 17:00:05,
 6626,9,1601,enrolled,,2026-11-29 17:00:05,
 6627,9,1602,enrolled,,2026-11-29 17:00:05,
-6628,39,45,enrolled,,2026-12-01 11:33:37,

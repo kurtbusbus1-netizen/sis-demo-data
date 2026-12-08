@@ -1,0 +1,8 @@
+*.sqlite
+*.sqlite3
+*.db
+*.local.php
+.env
+logs/
+tools/PUBLIC-URL.txt
+*.log

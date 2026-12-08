@@ -1,0 +1,14 @@
+id,category,text,kind,sort_order,is_active
+1,Teaching and subject mastery,The instructor shows a strong understanding of the subject.,rating,10,1
+2,Teaching and subject mastery,The instructor explains lessons clearly and in an organized way.,rating,20,1
+3,Teaching and subject mastery,The instructor connects lessons to real situations and examples.,rating,30,1
+4,Communication,The instructor communicates clearly and listens to questions.,rating,40,1
+5,Communication,The instructor gives feedback that helps me improve.,rating,50,1
+6,Class management,The instructor starts and ends class on time.,rating,60,1
+7,Class management,The instructor uses class time well and follows the course outline.,rating,70,1
+8,Fairness and assessment,"Exams, quizzes, and requirements match what was taught.",rating,80,1
+9,Fairness and assessment,The instructor grades fairly and returns results on time.,rating,90,1
+10,Professionalism,The instructor treats students with respect.,rating,100,1
+11,Professionalism,The instructor is available for consultation when needed.,rating,110,1
+12,Comments,What does the instructor do well?,comment,120,1
+13,Comments,What could the instructor do better?,comment,130,1

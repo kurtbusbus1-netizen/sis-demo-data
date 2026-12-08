@@ -1,5 +1,4 @@
 id,student_id,term_id,status,note,submitted_at,approved_by,approved_at,registered_by,registered_at,cor_no
-2,35,1,registered,,2026-11-29 14:08:02,,,3,2026-11-29 14:22:50,COR-20261-000002
 221,3,1,registered,,2026-11-29 17:00:05,16,2026-11-29 17:00:05,12,2026-11-29 17:00:05,COR-20261-000221
 222,6,1,approved,,2026-11-29 17:00:05,16,2026-11-29 17:00:05,,,
 223,13,1,submitted,,2026-11-29 17:00:05,,,,,

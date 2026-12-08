@@ -1,24 +1,12 @@
 id,name,email,password_hash,role,is_active,must_change_password,last_login_at,created_at,program_id,totp_secret,totp_enabled,session_version,privacy_accepted_at,email_verified_at
 1,Super Admin,superadmin@sis.local,$2y$10$UaCxzykOQI7f08nOWEyrveSMOQQ8gc1qVPqzALx1MuBbJFLSeuGre,super_admin,1,0,2026-11-27 19:52:13,2026-11-27 18:13:24,,,0,1,,
-2,kurt busbus,kurtbusbus@gmail.com,$2y$10$3sZ0IJafFuZqedkTpb0yNeSx1qa4ewxdAxdIsQz7oaynDRPIiWbPq,student,1,0,2026-11-29 16:01:52,2026-11-27 18:22:23,,,0,1,2026-11-29 11:53:34,2026-11-27 19:35:46
-3,kurt busbuss,kurtbusbus1@gmail.com,$2y$10$kfMB4etD/BG06n2hg03YpuN/BMBWW6he0y4Et0UppLNQxQMbkdTuC,admin,1,0,2026-11-29 14:15:37,2026-11-27 18:23:38,,R5TFA6W52TOACQ6IIWHYQKWDHFRYBJV6,1,1,2026-11-28 17:25:32,
-4,jomer busbus,jomerbusbus@gmail.com,$2y$10$4W82/vzgNRV9Ec96jsR32ux44TunuodYWxpDtLDiK4Musq3IK1QTi,student,1,0,,2026-11-27 19:32:19,,,0,1,,2026-11-27 19:32:19
-5,Maria Santos,maria.santos@student.demo,$2y$10$HrcBYrlHgWh6lpnRmXoaLurPCepASfsSfNfA8jzx79ZuEEnPbVrdO,student,1,0,2026-11-29 17:28:12,2026-11-27 19:57:38,,,0,1,2026-11-28 17:34:57,2026-11-29 10:45:17
-7,Paolo Garcia,paolo.garcia@student.demo,$2y$10$Vv4PjAV/ntrVKcW3CDQReOnU.AOGzIHSLp8rznm6AI5mZBhewETNG,student,1,0,2026-11-29 17:00:07,2026-11-27 19:57:38,,,0,1,2026-11-29 16:10:47,2026-11-27 21:11:10
-11,Rosa Lopez,superadmin.demo@sis.demo,$2y$10$PnhImpEQnJlnJV/htALXueMXcRqleVNf1d8dWIpxuohaoDwW9XNmW,super_admin,1,0,2026-12-03 11:33:19,2026-11-27 20:13:24,,SZU6FV5PQIJDBHLNQVPE4K5PIRVFWAWS,1,4,2026-11-28 17:25:45,
-12,Ana Cruz,registrar@sis.demo,$2y$10$qh5XyMIGNINC1SQBv.B5/ufBvOE9hDjCVYBcLQqa./rMc8LvcLupG,admin,1,0,2026-12-01 10:15:48,2026-11-27 20:13:24,,YU65CYUOGPWVNSXBBQTRHFZOUTOBL2MR,1,1,2026-11-29 14:18:00,
-14,Prof. Cruz,prof.cruz@sis.demo,$2y$10$l0lrpHHp0blVzoi6ogSqquI8GEmzyZwX08yV5Cmlo0AnsZo2UZbz6,instructor,1,0,2026-11-29 17:00:07,2026-11-28 17:25:17,,JBSWY3DPEHPK3PXP,1,1,2026-11-29 16:10:47,
-16,Dr. Villanueva,chair.bsit@sis.demo,$2y$10$l0lrpHHp0blVzoi6ogSqquI8GEmzyZwX08yV5Cmlo0AnsZo2UZbz6,chair,1,0,2026-11-29 17:00:06,2026-11-28 17:25:17,1,JBSWY3DPEHPK3PXP,1,1,2026-11-29 16:10:47,
-17,Lorna Dizon,cashier@sis.demo,$2y$10$l0lrpHHp0blVzoi6ogSqquI8GEmzyZwX08yV5Cmlo0AnsZo2UZbz6,cashier,1,0,2026-11-29 17:00:07,2026-11-28 17:25:17,,JBSWY3DPEHPK3PXP,1,1,2026-11-29 16:10:47,
-19,Jake Hanma,hackerim871@gmail.com,$2y$10$1Pk4YR0dPDhA7pKB2h1PZuOYoqINfoZg/f41qbn5zdUD.fHkaZvKi,student,1,0,,2026-11-29 11:09:08,,,0,1,,
-26,Test Mailer,kurtbusbus1+sis@gmail.com,$2y$10$GUZrnhE9pLqrlmmRV8Qkou149zjX7xojb/XioBr.m0BLu4iPXewye,student,1,0,,2026-11-29 11:51:54,,,0,1,,
-29,Public Test,kurtbusbus1+pub@gmail.com,$2y$10$6Zt6zNd5iSoYssicWW/eSeftj1cOOPc/wDSzt/d5ftq49xBxH1tIG,student,1,0,,2026-11-29 12:08:57,,,0,1,,
-30,IvanRey Sercoso,sercosoivanrey@gmail.com,$2y$10$tdtLCmVLTlsASl1saCF8.OZbU5bJAefZftlhktTeVdGYpAvM0cdVG,student,1,0,2026-11-29 15:17:11,2026-11-29 13:35:24,,,0,1,2026-11-29 13:35:56,2026-11-29 13:35:49
-31,Ivan2 Sercoso2,imyeowoim@gmail.com,$2y$10$VsBqy6xKm3O/ENZDFnssB.98VJs5tSbWLeIFXwFTYnDIAkEgXyEAm,student,1,0,2026-11-29 14:02:35,2026-11-29 14:01:56,,,0,1,2026-11-29 14:02:37,2026-11-29 14:02:35
-32,Tristan Beatriz,beatriztristan91@gmail.com,$2y$10$IYqLGJMJN4OkNoaEMcGswuW8BcortF4WHwMnPli/VbVlFQtjc0Fhi,student,1,0,2026-11-29 15:18:04,2026-11-29 15:17:38,,,0,1,2026-11-29 15:18:15,2026-11-29 15:18:04
-33,Hania Alonto,haniaalonto01@gmail.com,$2y$10$ezL8MwymkWujAZzX5XXzXOjkbF9WrIkrSOqqY36dpmxWWwbyecG4y,student,1,0,,2026-11-29 15:18:12,,,0,1,,
-34,Ciel Phantomhive,haniaalonto23@gmail.com,$2y$10$epKDIFLKTd/gR4VUJsm/SOASOD7p/qNVcCHxMay4w/QRvjktUQf4W,student,1,0,2026-12-01 12:02:40,2026-11-29 15:28:24,,,0,1,2026-11-29 15:28:56,2026-11-29 15:28:51
-35,Sofia Aquino,sofia.aquino@student.demo,$2y$10$nXZRN67qaRn7cQD8iTKzYuPLeY0SvGgUAAaXqsLeSxtAcrKjjgj9K,student,1,0,2026-11-29 17:00:08,2026-11-29 16:10:48,,,0,1,2026-11-29 16:10:47,2026-11-29 16:10:47
+5,Maria Santos,maria.santos@student.demo,$2y$10$HrcBYrlHgWh6lpnRmXoaLurPCepASfsSfNfA8jzx79ZuEEnPbVrdO,student,1,0,2026-12-08 19:47:51,2026-11-27 19:57:38,,,0,1,2026-11-28 17:34:57,2026-11-29 10:45:17
+7,Paolo Garcia,paolo.garcia@student.demo,$2y$10$Vv4PjAV/ntrVKcW3CDQReOnU.AOGzIHSLp8rznm6AI5mZBhewETNG,student,1,0,2026-12-08 17:05:22,2026-11-27 19:57:38,,,0,1,2026-11-29 16:10:47,2026-11-27 21:11:10
+11,Rosa Lopez,superadmin.demo@sis.demo,$2y$10$PnhImpEQnJlnJV/htALXueMXcRqleVNf1d8dWIpxuohaoDwW9XNmW,super_admin,1,0,2026-12-08 20:00:21,2026-11-27 20:13:24,,SZU6FV5PQIJDBHLNQVPE4K5PIRVFWAWS,1,4,2026-11-28 17:25:45,
+12,Ana Cruz,registrar@sis.demo,$2y$10$qh5XyMIGNINC1SQBv.B5/ufBvOE9hDjCVYBcLQqa./rMc8LvcLupG,admin,1,0,2026-12-08 19:48:09,2026-11-27 20:13:24,,YU65CYUOGPWVNSXBBQTRHFZOUTOBL2MR,1,1,2026-11-29 14:18:00,
+14,Prof. Cruz,prof.cruz@sis.demo,$2y$10$l0lrpHHp0blVzoi6ogSqquI8GEmzyZwX08yV5Cmlo0AnsZo2UZbz6,instructor,1,0,2026-12-08 19:47:40,2026-11-28 17:25:17,,JBSWY3DPEHPK3PXP,1,1,2026-11-29 16:10:47,
+16,Dr. Villanueva,chair.bsit@sis.demo,$2y$10$l0lrpHHp0blVzoi6ogSqquI8GEmzyZwX08yV5Cmlo0AnsZo2UZbz6,chair,1,0,2026-12-08 19:48:12,2026-11-28 17:25:17,1,JBSWY3DPEHPK3PXP,1,1,2026-11-29 16:10:47,
+17,Lorna Dizon,cashier@sis.demo,$2y$10$l0lrpHHp0blVzoi6ogSqquI8GEmzyZwX08yV5Cmlo0AnsZo2UZbz6,cashier,1,0,2026-12-08 19:48:04,2026-11-28 17:25:17,,JBSWY3DPEHPK3PXP,1,1,2026-11-29 16:10:47,
+35,Sofia Aquino,sofia.aquino@student.demo,$2y$10$nXZRN67qaRn7cQD8iTKzYuPLeY0SvGgUAAaXqsLeSxtAcrKjjgj9K,student,1,0,2026-12-08 17:05:28,2026-11-29 16:10:48,,,0,1,2026-11-29 16:10:47,2026-11-29 16:10:47
 36,Rafael Torres,rafael.torres@student.demo,$2y$10$nXZRN67qaRn7cQD8iTKzYuPLeY0SvGgUAAaXqsLeSxtAcrKjjgj9K,student,1,0,2026-11-29 17:00:08,2026-11-29 16:10:48,,,0,1,2026-11-29 16:10:47,2026-11-29 16:10:47
 37,Trisha Lim,trisha.lim@student.demo,$2y$10$nXZRN67qaRn7cQD8iTKzYuPLeY0SvGgUAAaXqsLeSxtAcrKjjgj9K,student,1,0,2026-11-29 17:28:11,2026-11-29 16:10:48,,,0,1,2026-11-29 16:10:47,2026-11-29 16:10:47
-38,Jomer Busbus,kurtbusbusalt1@gmail.com,$2y$10$jLbCij.8WxtREy4IUvuIfOwdQ.YaWtjr70J80ONKnKaLyhzsS.Lju,student,1,0,2026-12-02 11:25:44,2026-12-02 11:25:05,,,0,1,2026-12-02 11:26:21,2026-12-02 11:25:44
